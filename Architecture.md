@@ -1,0 +1,7 @@
+## Architecture
+
+```
+/
+---/src
+---/pages
+```
