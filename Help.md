@@ -1,3 +1,3 @@
 To run generation of openapi services do this on the dev configuration in WebStorm:
 
-![WebStorm help](https://imgur.com/a/2x7CvSP)
+![WebStorm help](https://i.imgur.com/43MOIrm.png)
